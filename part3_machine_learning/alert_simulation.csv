@@ -1,0 +1,4 @@
+Scenario,Simulated MAE,Threshold,Status
+Normal performance,280.6733643026795,421.01004645401923,PASS
+Moderate deterioration,336.8080371632154,421.01004645401923,PASS
+Substantial deterioration,505.2120557448231,421.01004645401923,ALERT

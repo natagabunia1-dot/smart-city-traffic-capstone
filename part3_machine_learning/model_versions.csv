@@ -1,0 +1,6 @@
+Version,Model,Primary Metric,Test Performance,Status
+regression_v1,Linear Regression,MAE,721.8276,Baseline
+regression_v2,Random Forest Regressor,MAE,270.4153,Selected
+regression_v3,Neural Network,MAE,302.613,Alternative
+classification_v1,Logistic Regression,F1,0.8253,Baseline
+classification_v2,Random Forest Classifier,F1,0.917,Selected

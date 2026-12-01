@@ -1,0 +1,6 @@
+Model,Version,Task,Run ID
+Linear Regression,regression_v1,Regression,1d2fba69fe5b4ceb8ce09d8bf2db5fb5
+Random Forest Regressor,regression_v2,Regression,3c7c1b15fd694b4a94cea6cac3b4ca8a
+Neural Network,regression_v3,Regression,dbe389f830544406b65b1eb16b46db54
+Logistic Regression,classification_v1,Classification,784d546d22074f448138fa3bdfd4b491
+Random Forest Classifier,classification_v2,Classification,53a58f7d765245fbaa53dc57292ba12a

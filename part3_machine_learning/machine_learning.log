@@ -1,0 +1,59 @@
+2026-12-01 22:30:42,604 | INFO | __main__ | Dataset loaded: (48187, 39)
+2026-12-01 22:33:41,354 | INFO | __main__ | Training Linear Regression
+2026-12-01 22:33:41,607 | INFO | __main__ | Completed Linear Regression
+2026-12-01 22:33:41,609 | INFO | __main__ | Training Random Forest Regressor
+2026-12-01 22:33:42,777 | INFO | __main__ | Completed Random Forest Regressor
+2026-12-01 22:34:38,831 | INFO | __main__ | Regression prediction figure saved.
+2026-12-01 22:34:58,039 | INFO | __main__ | Training Logistic Regression
+2026-12-01 22:34:58,274 | INFO | __main__ | Completed Logistic Regression
+2026-12-01 22:34:58,276 | INFO | __main__ | Training Random Forest Classifier
+2026-12-01 22:34:58,837 | INFO | __main__ | Completed Random Forest Classifier
+2026-12-01 22:35:11,875 | INFO | __main__ | Confusion matrix saved.
+2026-12-01 22:35:23,210 | INFO | __main__ | ROC curve saved.
+2026-12-01 22:35:32,452 | INFO | __main__ | All four models successfully saved.
+2026-12-01 22:38:55,178 | INFO | __main__ | Clustering features prepared.
+2026-12-01 22:39:09,074 | INFO | __main__ | Clustering evaluation figure saved.
+2026-12-01 22:39:12,079 | INFO | __main__ | K-means completed with 4 clusters
+2026-12-01 22:39:18,944 | INFO | __main__ | Traffic cluster figure saved.
+2026-12-01 22:40:08,657 | INFO | __main__ | Generated 144 association rules
+2026-12-01 22:40:25,968 | INFO | __main__ | Unsupervised learning outputs saved.
+2026-12-01 22:42:38,506 | INFO | __main__ | Epoch 10: Validation MAE 322.87
+2026-12-01 22:42:40,296 | INFO | __main__ | Epoch 20: Validation MAE 315.82
+2026-12-01 22:42:41,756 | INFO | __main__ | Early stopping activated.
+2026-12-01 22:42:41,757 | INFO | __main__ | Neural network training completed.
+2026-12-01 22:43:14,850 | INFO | __main__ | Neural network learning curve saved.
+2026-12-01 22:43:20,429 | INFO | __main__ | Neural network successfully saved.
+2026-12-01 22:44:33,400 | INFO | __main__ | SHAP values calculated.
+2026-12-01 22:44:33,804 | INFO | __main__ | SHAP importance figure saved.
+2026-12-01 22:44:34,783 | INFO | __main__ | SHAP summary figure saved.
+2026-12-01 22:50:30,871 | INFO | __main__ | MLflow experiment recorded: Linear Regression
+2026-12-01 22:50:31,205 | INFO | __main__ | MLflow experiment recorded: Random Forest Regressor
+2026-12-01 22:50:31,377 | INFO | __main__ | MLflow experiment recorded: Neural Network
+2026-12-01 22:50:31,533 | INFO | __main__ | MLflow experiment recorded: Logistic Regression
+2026-12-01 22:50:31,735 | INFO | __main__ | MLflow experiment recorded: Random Forest Classifier
+2026-12-01 22:50:32,521 | INFO | recommendation | Recommendation requested: Weekday, Clear, hours 6-22
+2026-12-01 22:50:32,580 | INFO | recommendation | Travel recommendation generated.
+2026-12-01 22:50:33,257 | INFO | recommendation | Recommendation requested: Weekend, Rain, hours 6-22
+2026-12-01 22:50:33,304 | INFO | recommendation | Travel recommendation generated.
+2026-12-01 22:50:43,236 | INFO | __main__ | Recommendation results saved.
+2026-12-01 22:51:47,716 | INFO | __main__ | Model version documentation saved.
+2026-12-01 22:52:36,951 | INFO | deployment | Traffic prediction generated.
+2026-12-01 22:52:45,050 | WARNING | deployment | Invalid API input: Missing features: ['day_of_week', 'month', 'is_weekend', 'is_holiday', 'hour_sin', 'hour_cos', 'day_sin', 'day_cos', 'temperature_c', 'rain_1h', 'snow_1h', 'clouds_all', 'is_raining', 'is_snowing', 'is_rush_hour', 'is_low_visibility', 'weather_Clear', 'weather_Clouds', 'weather_Drizzle', 'weather_Fog', 'weather_Haze', 'weather_Mist', 'weather_Rain', 'weather_Smoke', 'weather_Snow', 'weather_Squall', 'weather_Thunderstorm']
+2026-12-01 22:53:10,403 | INFO | __main__ | Baseline MAE: 280.67
+2026-12-01 22:53:10,404 | INFO | __main__ | Monitoring threshold: 421.01
+2026-12-01 22:53:10,535 | INFO | __main__ | 2018-01: MAE 418.22, Status PASS
+2026-12-01 22:53:10,544 | INFO | __main__ | 2018-02: MAE 293.30, Status PASS
+2026-12-01 22:53:10,545 | INFO | __main__ | 2018-03: MAE 264.31, Status PASS
+2026-12-01 22:53:10,547 | WARNING | __main__ | Performance alert for 2018-04: MAE 439.78
+2026-12-01 22:53:10,549 | INFO | __main__ | 2018-05: MAE 222.02, Status PASS
+2026-12-01 22:53:10,551 | INFO | __main__ | 2018-06: MAE 188.06, Status PASS
+2026-12-01 22:53:10,553 | INFO | __main__ | 2018-07: MAE 263.19, Status PASS
+2026-12-01 22:53:10,556 | INFO | __main__ | 2018-08: MAE 189.92, Status PASS
+2026-12-01 22:53:10,559 | INFO | __main__ | 2018-09: MAE 247.56, Status PASS
+2026-12-01 22:53:10,564 | INFO | __main__ | Monitoring results saved.
+2026-12-01 22:53:30,078 | INFO | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-01 22:53:30,081 | INFO | matplotlib.category | Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-12-01 22:53:30,555 | INFO | __main__ | Monitoring dashboard saved.
+2026-12-01 22:53:38,014 | WARNING | __main__ | Simulated performance deterioration test completed.
+2026-12-01 22:54:45,402 | INFO | __main__ | Model fairness analysis completed.
+2026-12-01 22:54:51,917 | INFO | __main__ | Fairness analysis figure saved.
