@@ -1,0 +1,24 @@
+2026-12-01 22:04:52,383 | INFO | __main__ | Loaded raw dataset: 48204 rows and 9 columns
+2026-12-01 22:04:52,385 | INFO | __main__ | Schema validation successful.
+2026-12-01 22:04:52,424 | INFO | __main__ | holiday: no categorical corrections needed
+2026-12-01 22:04:52,460 | INFO | __main__ | weather_main: no categorical corrections needed
+2026-12-01 22:04:52,491 | WARNING | __main__ | weather_description: standardised or filled 1730 rows
+2026-12-01 22:04:52,523 | INFO | __main__ | All timestamps are valid.
+2026-12-01 22:04:52,526 | INFO | __main__ | temp: numeric validation successful
+2026-12-01 22:04:52,529 | INFO | __main__ | rain_1h: numeric validation successful
+2026-12-01 22:04:52,531 | INFO | __main__ | snow_1h: numeric validation successful
+2026-12-01 22:04:52,534 | INFO | __main__ | clouds_all: numeric validation successful
+2026-12-01 22:04:52,536 | INFO | __main__ | traffic_volume: numeric validation successful
+2026-12-01 22:04:52,632 | WARNING | __main__ | Removed 17 exact duplicate rows
+2026-12-01 22:04:52,636 | WARNING | __main__ | temp: replaced 10 impossible readings with NaN
+2026-12-01 22:04:52,639 | WARNING | __main__ | rain_1h: replaced 1 impossible readings with NaN
+2026-12-01 22:04:52,641 | INFO | __main__ | snow_1h: no impossible readings detected
+2026-12-01 22:04:52,642 | INFO | __main__ | clouds_all: no impossible readings detected
+2026-12-01 22:04:52,644 | INFO | __main__ | Traffic volume validation successful.
+2026-12-01 22:04:52,650 | WARNING | __main__ | temp: imputed 4 rows in month 1
+2026-12-01 22:04:52,656 | WARNING | __main__ | temp: imputed 6 rows in month 2
+2026-12-01 22:04:52,664 | WARNING | __main__ | rain_1h: imputed 1 rows in month 7
+2026-12-01 22:04:52,670 | INFO | __main__ | snow_1h: no imputation required
+2026-12-01 22:04:52,677 | INFO | __main__ | clouds_all: no imputation required
+2026-12-01 22:04:52,696 | INFO | __main__ | Cleaned dataset: 48187 rows and 9 columns
+2026-12-01 22:04:53,021 | INFO | __main__ | Cleaned dataset saved to C:\Users\lenovo\Documents\smart-city-traffic-capstone\part2_python\traffic_cleaned.csv
