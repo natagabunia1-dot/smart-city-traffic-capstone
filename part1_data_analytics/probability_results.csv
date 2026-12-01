@@ -1,0 +1,6 @@
+Measure,Probability,Percentage
+P(Congestion),0.1472906812712638,14.73
+P(Clear Weather),0.277798522944154,27.78
+P(Congestion AND Clear Weather),0.03657372832130114,3.66
+P(Clear Weather | Congestion),0.2483098591549296,24.83
+P(High Temperature | Congestion),0.26295774647887327,26.3
