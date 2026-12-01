@@ -1,0 +1,8 @@
+2026-12-01 22:08:03,157 | INFO | __main__ | Before feature engineering: 48187 rows, 9 columns
+2026-12-01 22:08:03,210 | INFO | __main__ | Time features created.
+2026-12-01 22:08:03,221 | INFO | __main__ | Weather and rush-hour features created.
+2026-12-01 22:08:03,246 | INFO | __main__ | Created 11 weather indicator columns.
+2026-12-01 22:08:03,250 | INFO | __main__ | Numerical scaling completed.
+2026-12-01 22:08:03,266 | INFO | __main__ | Congestion target variables created.
+2026-12-01 22:08:03,267 | INFO | __main__ | After feature engineering: 48187 rows, 39 columns
+2026-12-01 22:08:04,465 | INFO | __main__ | Feature dataset saved to C:\Users\lenovo\Documents\smart-city-traffic-capstone\part2_python\traffic_features.csv
