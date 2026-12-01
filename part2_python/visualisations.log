@@ -1,0 +1,5 @@
+2026-12-01 22:09:12,925 | INFO | __main__ | Loaded 48187 observations for visualisation
+2026-12-01 22:09:13,555 | INFO | __main__ | Figure saved to C:\Users\lenovo\Documents\smart-city-traffic-capstone\part2_python\figures\01_hourly_traffic.png
+2026-12-01 22:09:14,382 | INFO | __main__ | Figure saved to C:\Users\lenovo\Documents\smart-city-traffic-capstone\part2_python\figures\02_weekday_weekend.png
+2026-12-01 22:09:15,059 | INFO | __main__ | Figure saved to C:\Users\lenovo\Documents\smart-city-traffic-capstone\part2_python\figures\03_hourly_congestion.png
+2026-12-01 22:09:15,275 | INFO | __main__ | All visualisations completed.
