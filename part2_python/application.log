@@ -1,0 +1,18 @@
+2026-12-01 22:11:14,034 | INFO | __main__ | Application loaded 48187 records
+2026-12-01 22:11:24,265 | INFO | __main__ | Menu option selected: 2
+2026-12-01 22:11:24,266 | INFO | __main__ | Command: high traffic hours
+2026-12-01 22:11:27,506 | INFO | __main__ | Menu option selected: 3
+2026-12-01 22:11:27,507 | INFO | __main__ | Command: compare weekday and weekend
+2026-12-01 22:11:29,489 | INFO | __main__ | Menu option selected: 4
+2026-12-01 22:11:29,490 | INFO | __main__ | Command: recommend travel periods
+2026-12-01 22:11:30,974 | INFO | __main__ | Menu option selected: 1
+2026-12-01 22:11:41,041 | INFO | __main__ | Command: search traffic | Date: 2017-01-01 12:00
+2026-12-01 22:11:43,756 | INFO | __main__ | Menu option selected: 1
+2026-12-01 22:11:53,699 | INFO | __main__ | Command: search traffic | Date: wrong-date
+2026-12-01 22:11:53,701 | ERROR | __main__ | Invalid date input: wrong-date
+2026-12-01 22:11:56,464 | INFO | __main__ | Menu option selected: 9
+2026-12-01 22:11:56,465 | ERROR | __main__ | Invalid menu option: 9
+2026-12-01 22:11:58,142 | INFO | __main__ | Menu option selected: 0
+2026-12-01 22:11:58,143 | INFO | __main__ | Application closed.
+2026-12-01 22:24:27,033 | ERROR | ipykernel.comm | No such comm target registered: jupyter.widget.control
+2026-12-01 22:24:27,037 | WARNING | Comm | No such comm: aa40bcd8-8bb9-47c1-9c20-9d5f3f09d1a7
